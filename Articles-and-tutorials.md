@@ -6,3 +6,4 @@
 
 #### You can do this with JS
 * [Nude.js](https://github.com/pa7/nude.js)
+* [Emotion detection](http://auduno.github.io/clmtrackr/examples/clm_emotiondetection.html)
