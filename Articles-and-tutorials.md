@@ -11,3 +11,4 @@
 #### Tools
 * [Names generator](http://uinames.com/)
 * [List of free tools for Devs](https://github.com/ripienaar/free-for-dev)
+* [SemVer calculator](http://blog.npmjs.org/post/115305091285/introducing-the-npm-semantic-version-calculator)
